@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Product_01</name>
+   <tag></tag>
+   <elementGuidId>f24a4fcc-7309-4d50-b04d-6dd11b8994bb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id=&quot;product-explorer-container&quot;]/div/div[1]/div[2]/div/div[2]/div[3]/div/div[1]/div/div/div[1]/figure/div/div[1]/a/img</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>false</useRalativeImagePath>
+</WebElementEntity>
